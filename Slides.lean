@@ -19,6 +19,7 @@ def fib : Nat → Nat
   | 1 => 1
   | n + 2 => fib (n + 1) + fib n
 ```
+# Evaluation
 
 ```lean
 #eval fib 10
