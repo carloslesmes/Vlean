@@ -1,10 +1,10 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["9b8bf4f7e76ff384.olean"],
+ {"o": ["d276ef2f4d604535.olean"],
   "m": false,
-  "i": "f9d3c2960326feba.ilean",
-  "c": "da69190f4f02c494.c"},
+  "i": "c8bfada4f74463b5.ilean",
+  "c": "696849d21048ef7b.c"},
  "log":
  [{"message":
    ".> LEAN_PATH=/Users/carloslesmes/Dropbox/Vlean/.lake/packages/subverso/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/MD4Lean/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/plausible/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/illuminate/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/Cli/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/verso/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/packages/verso-slides/.lake/build/lib/lean:/Users/carloslesmes/Dropbox/Vlean/.lake/build/lib/lean /Users/carloslesmes/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean /Users/carloslesmes/Dropbox/Vlean/Slides.lean -o /Users/carloslesmes/Dropbox/Vlean/.lake/build/lib/lean/Slides.olean -i /Users/carloslesmes/Dropbox/Vlean/.lake/build/lib/lean/Slides.ilean -c /Users/carloslesmes/Dropbox/Vlean/.lake/build/ir/Slides.c --setup /Users/carloslesmes/Dropbox/Vlean/.lake/build/ir/Slides.setup.json --json",
@@ -34,10 +34,10 @@
     ["module plugins", "00000000000006bb"]]],
   ["Lean 4.37.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
    "a46cd4c8c0283f67"],
-  ["/Users/carloslesmes/Dropbox/Vlean/Slides.lean", "81ddc1549c28c362"],
+  ["/Users/carloslesmes/Dropbox/Vlean/Slides.lean", "c4ac770e3db74694"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: Slides", "291e0c35ec2bc2ac"],
   ["Package.id?: (some my-slides)", "435b758890e7c26d"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "5f0b6437d8a86f2b"}
+ "depHash": "c8a9e08db6a30d8b"}
